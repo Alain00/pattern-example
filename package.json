@@ -1,0 +1,13 @@
+{
+  "name": "pattern-test",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "patterns": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
